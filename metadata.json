@@ -1,0 +1,6 @@
+{
+  "name": "Earphone",
+  "description": "Free multi-language music streaming and offline vault player with a tactile vinyl turntable interface.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

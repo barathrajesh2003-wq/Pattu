@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Earphone</string>
+    <string name="nav_discover">Stage</string>
+    <string name="nav_search">Explore</string>
+    <string name="nav_vault">Vault</string>
+    <string name="hero_subtitle">ALL LANGUAGES • FREE STREAM &amp; OFFLINE VAULT</string>
+    <string name="hero_title">Spin the world\nin your pocket.</string>
+    <string name="offline_ready">Offline Ready</string>
+    <string name="download_track">Download for offline</string>
+    <string name="vault_empty_title">Your Offline Vault is Quiet</string>
+    <string name="vault_empty_subtitle">Download any Tamil, Hindi, English, Telugu, Malayalam, or global track to listen anywhere with zero internet.</string>
+    <string name="import_audio">Import Audio</string>
+    <string name="shuffle_offline">Shuffle Vault</string>
+    <string name="search_hint">Search songs, Tamil, Hindi, Arijit, Anirudh...</string>
+    <string name="play_pause">Play or pause</string>
+    <string name="previous_track">Previous track</string>
+    <string name="next_track">Next track</string>
+</resources>
